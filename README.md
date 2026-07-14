@@ -1,7 +1,7 @@
 
 👋 Hi, I’m **Manish Singh**  
 
-I’m a **Software Engineer** with hands-on experience in building scalable web applications, APIs, and cloud-based systems. I work across the full stack using **PHP, Laravel, JavaScript, Node.js, Express.js, Python, FastAPI**, and both **SQL & NoSQL** databases.
+I’m a **Software Engineer** with hands-on experience in building scalable web applications, APIs, and cloud-based systems. I work across the full stack using **PHP, Laravel, JavaScript, Typescript, Node.js, Express.js**, and both **SQL & NoSQL** databases.
 
 Currently, I’m contributing to the **OTA (Online Travel Agency)** domain by developing **flight & hotel booking platforms** using **TripJack APIs**.
 
