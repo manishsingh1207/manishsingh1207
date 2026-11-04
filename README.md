@@ -1,13 +1,17 @@
 
-👋 Hi, I’m **Manish Singh**  
+# 👋 Hi, I'm **Manish Singh**
 
-I’m a **Software Engineer** with hands-on experience in building scalable web applications, APIs, and cloud-based systems. I work across the full stack using **PHP, Laravel, JavaScript, Typescript, Node.js, Express.js**, and both **SQL & NoSQL** databases.
+I'm a **Software Engineer** passionate about building scalable web applications, robust backend systems, and high-performance APIs.
 
-Currently, I’m contributing to the **OTA (Online Travel Agency)** domain by developing **flight & hotel booking platforms** using **TripJack APIs**.
+I specialize in full-stack development using **PHP, Laravel, JavaScript, TypeScript, Node.js, and Express.js**, with experience working across SQL and NoSQL databases.
 
-I focus on creating **clean backend systems**, **reliable APIs**, **CI/CD pipelines**, and **cloud-optimized deployments** using **Google Cloud, Docker, and Nginx**.
+My engineering interests include **backend architecture, RESTful API development, third-party integrations, database optimization, application security, and cloud infrastructure**.
 
-Always learning, always shipping. 🚀
+I also work with modern development and deployment tools, including **Google Cloud Platform (GCP), Docker, Nginx, GitHub Actions, and CI/CD pipelines**, to build reliable and maintainable applications.
+
+I'm continuously exploring new technologies, improving my engineering skills, and building solutions that solve real-world problems.
+
+**Always learning, always building, always shipping. 🚀**
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/www.linkedin.com/in/manish-singh-software-engineer) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:manishsingh1207k@gmail.com) 
