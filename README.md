@@ -1,17 +1,8 @@
-
-# 👋 Hi, I'm **Manish Singh**
+# 👋 Hi, I'm Manish Singh
 
 **Software Engineer | Full Stack Developer | AI Engineering | Cloud & DevOps**
 
-I'm a **Software Engineer** passionate about designing and building scalable, secure, and high-performance software solutions that solve real-world problems.
-
-I specialize in **Full Stack Development, Backend Engineering, API Development, and AI-Powered Applications**, with a strong focus on clean code, maintainability, scalability, and user experience.
-
-My engineering interests include **System Design, Software Architecture, Distributed Systems, Artificial Intelligence, Cloud Computing, DevOps, and Application Security**.
-
-I enjoy building intelligent applications, robust backend systems, automated workflows, and cloud-native solutions while exploring emerging technologies and modern engineering practices.
-
-I'm committed to continuous learning, technical innovation, and transforming complex business requirements into reliable and impactful digital products.
+Passionate about building scalable software, intelligent applications, and cloud-native solutions.
 
 **Always learning, always building, always shipping. 🚀**
 
@@ -37,22 +28,15 @@ I'm committed to continuous learning, technical innovation, and transforming com
 ![jQuery](https://img.shields.io/badge/jQuery-0769AD?style=for-the-badge&logo=jquery&logoColor=white)
 ![Blade](https://img.shields.io/badge/Blade-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
-![Lucide](https://img.shields.io/badge/Lucide-F56565?style=for-the-badge&logo=lucide&logoColor=white)
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
 ![NodeJS](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
 ![ExpressJS](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 ![REST API](https://img.shields.io/badge/REST_API-2563EB?style=for-the-badge)
 ![Socket.io](https://img.shields.io/badge/Socket.io-010101?style=for-the-badge&logo=socket.io&logoColor=white)
-![Zod](https://img.shields.io/badge/Zod-3068B7?style=for-the-badge&logo=zod&logoColor=white)
-![Twilio](https://img.shields.io/badge/Twilio-F22F46?style=for-the-badge&logo=twilio&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
 ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
-![Eloquent ORM](https://img.shields.io/badge/Eloquent_ORM-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
-![Laravel Cache](https://img.shields.io/badge/Laravel_Cache-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
-![Laravel Queues](https://img.shields.io/badge/Laravel_Queues-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
 ![LLM](https://img.shields.io/badge/LLM-475569?style=for-the-badge)
 ![RAG](https://img.shields.io/badge/RAG-7C3AED?style=for-the-badge)
 ![MCP](https://img.shields.io/badge/MCP-000000?style=for-the-badge)
@@ -80,9 +64,6 @@ I'm committed to continuous learning, technical innovation, and transforming com
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![NPM](https://img.shields.io/badge/NPM-CB3837?style=for-the-badge&logo=npm&logoColor=white)
 ![Composer](https://img.shields.io/badge/Composer-885630?style=for-the-badge&logo=composer&logoColor=white)
-![Nodemon](https://img.shields.io/badge/Nodemon-76D04B?style=for-the-badge&logo=nodemon&logoColor=white)
-![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
 ![PHPUnit](https://img.shields.io/badge/PHPUnit-366488?style=for-the-badge)
 ![Jest](https://img.shields.io/badge/Jest-C21325?style=for-the-badge&logo=jest&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
@@ -92,15 +73,10 @@ I'm committed to continuous learning, technical innovation, and transforming com
 ## 🎯 Current Focus
 
 - Full Stack Development & Backend Engineering
-- Advanced Laravel Development & Ecosystem
-- Learning Rust & Systems Programming
-- Learning Go (Golang) & High-Performance Backend Development
-- AI Engineering & Generative AI Applications
-- RAG Systems & MCP Integrations
-- Google Cloud Platform & Cloud-Native Applications
-- Kubernetes & Container Orchestration
+- Go, Rust & Systems Programming
+- AI Engineering, RAG & MCP
+- Cloud Computing, DevOps & Kubernetes
 - System Design & Software Architecture
-- DevOps & CI/CD Automation
 
 ## ✨ Developer Inspiration
 
