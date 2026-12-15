@@ -1,3 +1,6 @@
+
+<div align="center">
+
 # 👋 Hi, I'm Manish Singh
 
 **Software Engineer | Full Stack Developer | AI Engineering | Cloud & DevOps**
@@ -5,6 +8,8 @@
 Passionate about building scalable software, intelligent applications, and cloud-native solutions.
 
 **Always learning, always building, always shipping. 🚀**
+
+</div>
 
 ## 🌐 Socials & Portfolio
 
@@ -85,13 +90,18 @@ Passionate about building scalable software, intelligent applications, and cloud
 </div>
 
 <div align="center">
-  <img width="100%" src="https://profile-readme-generator.com/assets/snake.svg" alt="Snake Animation" />
+
+<img width="85%" src="https://profile-readme-generator.com/assets/snake.svg" alt="Snake Animation"/>
+
 </div>
 
 ---
 
 <div align="center">
 
-**🚀 Always Learning | Always Building | Always Shipping**
+**🚀 Always Learning · Always Building · Always Shipping**
+
+<sub>Turning ideas into impactful software.</sub>
 
 </div>
+
