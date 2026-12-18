@@ -83,8 +83,6 @@ Passionate about building scalable software, intelligent applications, and cloud
 - Cloud Computing, DevOps & Kubernetes
 - System Design & Software Architecture
 
-## ✨ Developer Inspiration
-
 <div align="center">
   <img src="https://readme-daily-quotes.vercel.app/api?category=programming&bg_color=ffffff&author_color=57606a&quote_color=24292f&border_radius=12" alt="Daily Developer Quote"/>
 </div>
