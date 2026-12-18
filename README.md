@@ -83,7 +83,7 @@ Passionate about building scalable software, intelligent applications, and cloud
 - Cloud Computing, DevOps & Kubernetes
 - System Design & Software Architecture
 
-<div align="center">
+<!-- <div align="center">
   <img src="https://readme-daily-quotes.vercel.app/api?category=programming&bg_color=ffffff&author_color=57606a&quote_color=24292f&border_radius=12" alt="Daily Developer Quote"/>
 </div>
 
@@ -91,7 +91,7 @@ Passionate about building scalable software, intelligent applications, and cloud
 
 <img width="85%" src="https://profile-readme-generator.com/assets/snake.svg" alt="Snake Animation"/>
 
-</div>
+</div> -->
 
 ---
 
